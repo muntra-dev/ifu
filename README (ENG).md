@@ -1,10 +1,10 @@
-![](images/label-art120.png)
+![](images/label-mdr.png)
 
-# Muntra Patient Management System (“MPMS”) Instructions For Use
+# Muntra Practice Management System (“MPMS”) Instructions For Use
 
 | Doc. No. | Date of First Issue | Last Issue No. | Last Issue Date |
 | -------- | ------------------- | -------------- | --------------- |
-| 15-01    | 23 Oct 2019         | Rev8           | 14 Aug 2026     |
+| 15-01    | 23 Oct 2019         | Rev9           | 9 Dec 2026      |
 
 A physical copy of this document should be regarded as an "uncontrolled copy". The holder of an uncontrolled copy is responsible for checking the accuracy of the document. Muntra's internal handling and review of documents is only done in the electronic version.
 
@@ -23,26 +23,26 @@ If you require this document in another language, please contact us at support@m
 
 ## 1. Labeling and Symbols
 
-**Publication date:** 2026-08-14
+**Publication date:** 2026-12-09
 
-**Revision number:** Rev8
+**Revision number:** Rev9
 
 **Basic UDI-DI:** 735016855mpms01EC
 
 **UDI-DI (GTIN):** 07350168550002
 
-The UDI carrier is also displayed on the software label within the application (About/Label screen).
+The UDI is also displayed on the software label within the application (About/Label screen) in GS1 format: (01)07350168550002(8012) followed by the software version.
 
 The current software version is displayed in the application's About screen.
 
-<!-- [Rev7 — NC Maj 1, sub-finding 4: CE marking claim qualified pending MDR conformity assessment] -->
+<!-- [Rev9 — CE marking under the MDR, certificate 28620262910] -->
 
 |                              |                                                                                                                                                                                                                                                   |
 | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ![](images/CE.png)           | MPMS is CE marked as a Class IIa medical device under Council Directive 93/42/EEC (MDD), EC certificate CE-MDD-0089/03/2021/01 issued by Notified Body NOTICE (NB 2764). MPMS is placed on the market as a legacy device under the transitional provisions of Article 120 of Regulation (EU) 2017/745 (MDR). Conformity assessment under the MDR is ongoing with Notified Body Intertek (NB 2862), which also performs the appropriate surveillance during the transitional period in accordance with Article 120(3e) MDR. MPMS is not yet certified under the MDR. |
+| ![](images/CE.png)           | MPMS is CE marked as a Class IIa medical device under Regulation (EU) 2017/745 (MDR), EU quality management system certificate 28620262910 issued by Notified Body Intertek Medical Notified Body AB (NB 2862). |
 | ![](images/Manufacturer.png) | **Manufacturer:**<br>Muntra AB<br>Narvavägen 12<br>115 22 Stockholm<br>Sweden<br><br>Phone: +46 (0)8-40 90 68 90<br>E-mail: support@muntra.se<br>Website: https://muntra.se<br><br>The **date of manufacture** is shown in the software. |
 | ![](images/IFU.png)          | **Read all instructions before use!**                                                                                                                                                                                                             |
-| ![](images/REF.png)          | The catalog number is MPMS Rev7.<br><br>Current product version is shown in the software (Version x.y.z).                                                                                                                                         |
+| ![](images/REF.png)          | The catalog number is MPMS.<br><br>Current product version is shown in the software (Version x.y.z).                                                                                                                                         |
 | ![](images/Warning.png)      | W A R N I N G !<br>This symbol alerts the user to the risk of possible injury, death or other serious adverse reactions.                                                                                                                          |
 | ![](images/Warning.png)      | C A U T I O N !<br>This symbol alerts the user to the risk of possible injury, death or other serious adverse reactions.                                                                                                                          |
 
@@ -95,10 +95,10 @@ The purpose of the desktop application is to enable MPMS to communicate with X-r
 
 ## 4. Regulatory Information
 
-<!-- [Rev7 — NC Maj 1, sub-finding 4: regulatory status qualified pending MDR conformity assessment] -->
-MPMS is CE marked as a Class IIa medical device under Council Directive 93/42/EEC (MDD) on the basis of EC certificate CE-MDD-0089/03/2021/01 issued by Notified Body NOTICE (NB 2764). The device continues to be placed on the market as a legacy device under the transitional provisions of Article 120 of Regulation (EU) 2017/745 (MDR). In accordance with Article 120(3) MDR, the MDR requirements on post-market surveillance, market surveillance, vigilance and registration of economic operators and devices apply in place of the corresponding MDD requirements. Muntra has applied for conformity assessment under the MDR with Notified Body Intertek (NB 2862), which also performs the appropriate surveillance during the transitional period (Article 120(3e) MDR). Under the MDR, MPMS is intended to be classified as a Class IIa medical device (Rule 11); MPMS is not yet certified under the MDR, and CE marking with Notified Body number 2862 will be applied only upon successful completion of that assessment. The product is in compliance with European standards according to table 2.
+<!-- [Rev9 — regulatory status under the MDR, certificate 28620262910] -->
+MPMS is CE marked as a Class IIa medical device (Rule 11) under Regulation (EU) 2017/745 (MDR) on the basis of EU quality management system certificate 28620262910 (Annex IX, Chapters I and III), issued on 20 November 2026 by Notified Body Intertek Medical Notified Body AB (NB 2862). The product is in compliance with European standards according to table 2.
 
-The medical device component of MPMS is the Image Handling Module (Class IIa under the MDD; intended Class IIa, Rule 11 under the MDR). The Third-Party X-Ray Software Integration module and the administrative modules are not medical devices and fall outside the scope of Regulation (EU) 2017/745. See the Classification Justification Document (Doc 012) for the complete module classification.
+The medical device component of MPMS is the Image Handling Module (Class IIa, Rule 11). The Third-Party X-Ray Software Integration module and the administrative modules are not medical devices and fall outside the scope of Regulation (EU) 2017/745. See the Classification Justification Document (Doc 012) for the complete module classification.
 
 **Table 2. Compliance with European standards**
 
@@ -112,16 +112,15 @@ The medical device component of MPMS is the Image Handling Module (Class IIa und
 | ISO 27001:2013          | Information technology — Security techniques — Information security management systems — Requirements                         |
 | MEDDEV 2.12/2 rev2      | Post-market Clinical Follow-up Studies                                                                                        |
 | MEDDEV 2.7/1 revision 4 | Clinical Evaluation: A Guide for Manufacturers and Notified Bodies                                                            |
-| Council Directive 93/42/EEC (MDD) | Medical Devices Directive — basis for the current CE marking (legacy device under Article 120 MDR) |
-| Regulation (EU) 2017/745 (MDR), Article 120(3) | Medical Devices Regulation — requirements on post-market surveillance, market surveillance, vigilance and registration |
+| Regulation (EU) 2017/745 (MDR) | Medical Devices Regulation — basis for the CE marking |
 
 ### 4.1 Medical Device Scope
 
-MPMS is a multi-module software platform. The CE marking with Notified Body number 2764 applies exclusively to the Image Handling module listed below. The remaining modules are distributed as part of the MPMS commercial platform but fall outside the scope of the CE marking.
+MPMS is a multi-module software platform. The CE marking with Notified Body number 2862 applies exclusively to the Image Handling module listed below. The remaining modules are distributed as part of the MPMS commercial platform but fall outside the scope of the CE marking.
 
 | Classification | Modules | CE Mark Scope |
 |---|---|---|
-| Class IIa (MDD; intended Class IIa, Rule 11 under the MDR) | Image Handling | CE marked under Directive 93/42/EEC (MDD) — NB 2764; legacy device under Article 120 MDR. MDR conformity assessment ongoing — NB 2862 (CE marking under the MDR to be applied on certification). |
+| Class IIa (Rule 11) | Image Handling | CE marked under Regulation (EU) 2017/745 (MDR) — NB 2862, certificate 28620262910 |
 | Class I (SaMD) | E-Prescription | Medical device; regulated by Swedish eHealth Agency. Not within scope of NB 2862 conformity assessment. |
 | Outside MDR scope | Third-Party X-Ray Software Integration; Electronic Health Records; Medical History; Periodontal Registration; Treatment Plans; Patient Risk Evaluation; Patient Analysis; Documents; Government Audits; Pre-Assessment Claims; Patient Data Management; Appointments Management; Scheduling and Booking; Financials; Referrals; Quality Management – Incidents | Not medical devices — outside MDR scope |
 
@@ -459,5 +458,6 @@ Additionally, the most common errors are explained and if possible resolved in <
 | Rev6         | 2026-03-01 | Added notified body identification (Section 4). Added medical device scope and module classification (Section 4.1). Added user precautions (Section 2). Added display and system requirements (Section 6.2). Added software lifetime statement (Section 5.6). | Pontus Green     |
 | Rev7         | 2026-05-10 | Updated to address Intertek NC Maj 1 (TD00674-001, Round 2). (1) Added Section 2.1 — Limitations of 2D Radiographic Imaging (MDR Annex I 23.4(s), 23.4(g)). (2) Added 7-day delivery commitment for printed IFU copies (Reg. (EU) 2021/2226, Art. 4(2)). (3) Added explicit list of eIFU access locations on the cover page. (4) Qualified CE marking statements (Sections 1, 4, 4.1) to reflect that MDR conformity assessment is ongoing. (5) Updated Section 6.2 display requirements to 1920 × 1080 px and 23–24 inches, aligned with hazard RM-RAD-03 risk control measures. | Pontus Green     |
 | Rev8         | 2026-08-14 | Added Basic UDI-DI and UDI-DI, panel type recommendation, module scope statement, and software version reference per IFU Consistency Checklist (EIFU-02). | Pontus Green     |
+| Rev9         | 2026-12-09 | CE marking under Regulation (EU) 2017/745 (MDR) with Notified Body Intertek (NB 2862), certificate 28620262910: label image and regulatory status (Sections 1, 4, 4.1) updated; references to the MDD and Article 120 removed. Device name aligned with the certificate: Muntra Practice Management System. Catalog number (REF) aligned with the label: MPMS. UDI format on the label stated (Section 1). Reviewed per IFU Consistency Checklist (EIFU-02). | Pontus Green     |
 
 

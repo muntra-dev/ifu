@@ -1,10 +1,10 @@
-![](images/label-art120.png)
+![](images/label-mdr-nor.png)
 
-# Muntra Patient Management System (“MPMS”) Bruksanvisning (Instructions For Use)
+# Muntra Practice Management System (“MPMS”) Bruksanvisning (Instructions For Use)
 
 | Dok.nr. | Dato for første utgave | Siste utgave nr. | Dato for siste utgave |
 | ------- | ---------------------- | ---------------- | --------------------- |
-| 15-01   | 23. okt. 2019          | Rev8             | 14. aug. 2026         |
+| 15-01   | 23. okt. 2019          | Rev9             | 9. des. 2026          |
 
 En fysisk kopi av dette dokumentet skal betraktes som en «ukontrollert kopi». Innehaveren av en ukontrollert kopi er ansvarlig for å kontrollere dokumentets riktighet. Muntras interne håndtering og gjennomgang av dokumenter gjøres kun i den elektroniske versjonen.
 
@@ -23,26 +23,26 @@ Hvis du trenger dette dokumentet på et annet språk, kontakt oss på support@mu
 
 ## 1. Merking og symboler
 
-**Publiseringsdato:** 2026-08-14
+**Publiseringsdato:** 2026-12-09
 
-**Revisjonsnummer:** Rev8
+**Revisjonsnummer:** Rev9
 
 **Grunnleggende UDI-DI:** 735016855mpms01EC
 
 **UDI-DI (GTIN):** 07350168550002
 
-UDI-bæreren vises også på programvarens etikett i applikasjonen (skjermbildet Om/Etikett).
+UDI vises også på programvarens etikett i applikasjonen (skjermbildet Om/Etikett) i GS1-format: (01)07350168550002(8012) etterfulgt av programvareversjonen.
 
 Gjeldende programvareversjon vises på applikasjonens Om-skjerm.
 
-<!-- [Rev7 — NC Maj 1, delfunn 4: CE-merkingspåstand kvalifisert mens MDR-samsvarsvurdering pågår] -->
+<!-- [Rev9 — CE-merking iht. MDR, sertifikat 28620262910] -->
 
 |                              |                                                                                                                                                                                                                                                   |
 | ---------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| ![](images/CE.png)           | MPMS er CE-merket som medisinsk utstyr i klasse IIa i henhold til rådsdirektiv 93/42/EØF (MDD), EF-sertifikat CE-MDD-0089/03/2021/01 utstedt av teknisk kontrollorgan NOTICE (NB 2764). MPMS bringes i omsetning som såkalt legacy-utstyr etter overgangsbestemmelsene i artikkel 120 i forordning (EU) 2017/745 (MDR). Samsvarsvurdering iht. MDR pågår hos teknisk kontrollorgan Intertek (NB 2862), som også utfører egnet tilsyn i overgangsperioden i samsvar med artikkel 120 nr. 3e i MDR. MPMS er ennå ikke sertifisert iht. MDR. |
+| ![](images/CE.png)           | MPMS er CE-merket som medisinsk utstyr i klasse IIa i henhold til forordning (EU) 2017/745 (MDR), EU-sertifikat for kvalitetsstyringssystem 28620262910 utstedt av teknisk kontrollorgan Intertek Medical Notified Body AB (NB 2862). |
 | ![](images/Manufacturer.png) | **Produsent:**<br>Muntra AB<br>Narvavägen 12<br>115 22 Stockholm<br>Sverige<br><br>Telefon: +46 (0)8-40 90 68 90<br>E-post: support@muntra.se<br>Nettsted: https://muntra.se<br><br>**Produksjonsdato** vises i programvaren. |
 | ![](images/IFU.png)          | **Les alle instruksjoner før bruk!**                                                                                                                                                                                                             |
-| ![](images/REF.png)          | Katalognummeret er MPMS Rev7.<br><br>Nåværende produktversjon vises i programvaren (Versjon x.y.z).                                                                                                                                              |
+| ![](images/REF.png)          | Katalognummeret er MPMS.<br><br>Nåværende produktversjon vises i programvaren (Versjon x.y.z).                                                                                                                                              |
 | ![](images/Warning.png)      | A D V A R S E L !<br>Dette symbolet varsler brukeren om risiko for mulig skade, død eller andre alvorlige bivirkninger.                                                                                                                          |
 | ![](images/Warning.png)      | F O R S I K T I G !<br>Dette symbolet varsler brukeren om risiko for mulig skade, død eller andre alvorlige bivirkninger.                                                                                                                        |
 
@@ -94,10 +94,10 @@ Hensikten med skrivebordsapplikasjonen er å muliggjøre kommunikasjon mellom MP
 
 ## 4. Regulatorisk informasjon
 
-<!-- [Rev7 — NC Maj 1, delfunn 4: regulatorisk status kvalifisert mens MDR-samsvarsvurdering pågår] -->
-MPMS er CE-merket som medisinsk utstyr i klasse IIa i henhold til rådsdirektiv 93/42/EØF (MDD) på grunnlag av EF-sertifikat CE-MDD-0089/03/2021/01 utstedt av teknisk kontrollorgan NOTICE (NB 2764). Produktet bringes fortsatt i omsetning som såkalt legacy-utstyr etter overgangsbestemmelsene i artikkel 120 i forordning (EU) 2017/745 (MDR). I samsvar med artikkel 120 nr. 3 i MDR gjelder MDRs krav til overvåking etter at utstyret er brakt i omsetning, markedstilsyn, sikkerhetsovervåking samt registrering av markedsdeltakere og utstyr i stedet for de tilsvarende kravene i MDD. Muntra har søkt om samsvarsvurdering iht. MDR hos teknisk kontrollorgan Intertek (NB 2862), som også utfører egnet tilsyn i overgangsperioden (artikkel 120 nr. 3e i MDR). Etter MDR er MPMS ment å klassifiseres som medisinsk utstyr i klasse IIa (regel 11); MPMS er ennå ikke sertifisert iht. MDR, og CE-merking med teknisk kontrollorgan nummer 2862 vil først bli påført når den vurderingen er fullført på vellykket måte. Produktet er i samsvar med europeiske standarder i tabell 2.
+<!-- [Rev9 — regulatorisk status iht. MDR, sertifikat 28620262910] -->
+MPMS er CE-merket som medisinsk utstyr i klasse IIa (regel 11) i henhold til forordning (EU) 2017/745 (MDR) på grunnlag av EU-sertifikat for kvalitetsstyringssystem 28620262910 (vedlegg IX, kapittel I og III), utstedt 20. november 2026 av teknisk kontrollorgan Intertek Medical Notified Body AB (NB 2862). Produktet er i samsvar med europeiske standarder i tabell 2.
 
-Den medisinsktekniske komponenten i MPMS er bildehåndteringsmodulen (klasse IIa etter MDD; tiltenkt klasse IIa, regel 11 etter MDR). Modulen for integrasjon med tredjeparts røntgenprogramvare samt de administrative modulene er ikke medisinsk utstyr og omfattes ikke av forordning (EU) 2017/745. Se klassifiseringsdokumentet (Doc 012) for fullstendig modulklassifisering.
+Den medisinsktekniske komponenten i MPMS er bildehåndteringsmodulen (klasse IIa, regel 11). Modulen for integrasjon med tredjeparts røntgenprogramvare samt de administrative modulene er ikke medisinsk utstyr og omfattes ikke av forordning (EU) 2017/745. Se klassifiseringsdokumentet (Doc 012) for fullstendig modulklassifisering.
 
 **Tabell 2. Samsvar med europeiske standarder**
 
@@ -111,16 +111,15 @@ Den medisinsktekniske komponenten i MPMS er bildehåndteringsmodulen (klasse IIa
 | ISO/IEC 27001:2013      | Informasjonsteknologi — Sikkerhetsteknikker — Ledelsessystemer for informasjonssikkerhet — Krav                                    |
 | MEDDEV 2.12/2 rev2      | Post-market kliniske oppfølgingsstudier                                                                                             |
 | MEDDEV 2.7/1 rev. 4     | Klinisk evaluering: Veiledning for produsenter og tekniske kontrollorgan (Notified Bodies)                                          |
-| Rådsdirektiv 93/42/EØF (MDD) | Direktivet om medisinsk utstyr — grunnlag for gjeldende CE-merking (legacy-utstyr etter artikkel 120 i MDR) |
-| Forordning (EU) 2017/745 (MDR), artikkel 120 nr. 3 | Forordningen om medisinsk utstyr — krav til overvåking etter omsetning, markedstilsyn, sikkerhetsovervåking og registrering |
+| Forordning (EU) 2017/745 (MDR) | Forordningen om medisinsk utstyr — grunnlag for CE-merkingen |
 
 ### 4.1 Omfang av medisinsk utstyr
 
-MPMS er en programvareplattform med flere moduler. CE-merkingen med teknisk kontrollorgan nummer 2764 gjelder utelukkende modulen Image Handling oppført nedenfor. De øvrige modulene distribueres som del av MPMS' kommersielle plattform, men faller utenfor CE-merkingens virkeområde.
+MPMS er en programvareplattform med flere moduler. CE-merkingen med teknisk kontrollorgan nummer 2862 gjelder utelukkende modulen Image Handling oppført nedenfor. De øvrige modulene distribueres som del av MPMS' kommersielle plattform, men faller utenfor CE-merkingens virkeområde.
 
 | Klassifisering | Moduler | CE-merkingens omfang |
 |---|---|---|
-| Klasse IIa (MDD; tiltenkt klasse IIa, regel 11 etter MDR) | Image Handling | CE-merket iht. direktiv 93/42/EØF (MDD) — NB 2764; legacy-utstyr etter artikkel 120 i MDR. MDR-samsvarsvurdering pågår — NB 2862 (CE-merking iht. MDR påføres ved sertifisering). |
+| Klasse IIa (regel 11) | Image Handling | CE-merket iht. forordning (EU) 2017/745 (MDR) — NB 2862, sertifikat 28620262910 |
 | Klasse I (SaMD) | E-Prescription | Medisinsk utstyr; regulert av svenske E-hälsomyndigheten. Ikke innenfor NB 2862s samsvarsvurdering. |
 | Utenfor MDR-virkeområde | Third-Party X-Ray Software Integration; Electronic Health Records; Medical History; Periodontal Registration; Treatment Plans; Patient Risk Evaluation; Patient Analysis; Documents; Government Audits; Pre-Assessment Claims; Patient Data Management; Appointments Management; Scheduling and Booking; Financials; Referrals; Quality Management – Incidents | Ikke medisinsk utstyr — utenfor MDR-virkeområde |
 
@@ -455,3 +454,4 @@ I tillegg er de vanligste feilene forklart – og der mulig løst – i <a href=
 | Rev6         | 2026-03-01 | Lagt til identifikasjon av teknisk kontrollorgan (avsnitt 4). Lagt til omfang av medisinsk utstyr og modulklassifisering (avsnitt 4.1). Lagt til forholdsregler for brukere (avsnitt 2). Lagt til skjerm- og systemkrav (avsnitt 6.2). Lagt til uttalelse om programvarens levetid (avsnitt 5.6). | Pontus Green         |
 | Rev7         | 2026-05-10 | Oppdatert for å lukke Intertek NC Maj 1 (TD00674-001, Runde 2). (1) Lagt til avsnitt 2.1 — Begrensninger ved 2D-radiografisk bildediagnostikk (MDR Vedlegg I 23.4(s), 23.4(g)). (2) Lagt til forpliktelse om levering innen 7 kalenderdager for utskrevne kopier av bruksanvisningen (Forordning (EU) 2021/2226, Art. 4(2)). (3) Lagt til en eksplisitt liste over plasseringer der eIFU er tilgjengelig på forsiden. (4) Kvalifisert CE-merkingspåstand (avsnitt 1, 4, 4.1) for å gjenspeile at MDR-samsvarsvurdering pågår. (5) Oppdatert skjermkrav i avsnitt 6.2 til 1920 × 1080 piksler og 23–24 tommer, i samsvar med risikoreduserende tiltak for faren RM-RAD-03. | Pontus Green         |
 | Rev8         | 2026-08-14 | Lagt til grunnleggende UDI-DI og UDI-DI, anbefaling om paneltype, erklæring om modulomfang samt henvisning til programvareversjon iht. IFU Consistency Checklist (EIFU-02). | Pontus Green         |
+| Rev9         | 2026-12-09 | CE-merking iht. forordning (EU) 2017/745 (MDR) med teknisk kontrollorgan Intertek (NB 2862), sertifikat 28620262910: etikettbilde og regulatorisk status (avsnitt 1, 4, 4.1) oppdatert; henvisninger til MDD og artikkel 120 fjernet. Produktnavnet tilpasset sertifikatet: Muntra Practice Management System. Katalognummer (REF) tilpasset etiketten: MPMS. UDI-format på etiketten angitt (avsnitt 1). Gjennomgått iht. IFU Consistency Checklist (EIFU-02). | Pontus Green         |
